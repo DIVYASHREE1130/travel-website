@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Travelly | Book</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <nav class="navbar">
+      <h1 class="logo">Travelly</h1>
+      <ul class="nav-links">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="book.html">Book</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="book">
+      <h2>Book Your Trip</h2>
+      <form class="book-form" id="bookForm">
+        <label for="name">Name</label>
+        <input id="name" type="text" placeholder="Your Name" required>
+
+        <label for="email">Email</label>
+        <input id="email" type="email" placeholder="Your Email" required>
+
+        <label for="destination">Destination</label>
+        <input id="destination" type="text" placeholder="Destination" required>
+
+        <label for="date">Date</label>
+        <input id="date" type="date" required>
+
+        <button type="submit" class="btn">Submit</button>
+      </form>
+
+      
+      <div id="confirmation" class="confirmation" role="status" aria-live="polite"></div>
+    </section>
+  </main>
+
+  
+  
+  <script>
+    const form = document.getElementById('bookForm');
+    const confirmation = document.getElementById('confirmation');
+
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      confirmation.textContent = "✅ Your booking has been confirmed! We’ll contact you shortly.";
+      confirmation.classList.add('show');
+      form.reset();
+    });
+  </script>
+  
+<footer>
+  <div class="footer-container">
+    <div class="footer-section">
+      <h3>Travelly</h3>
+      <p>Your trusted partner for unforgettable journeys around the world.</p>
+    </div>
+
+    <div class="footer-section">
+      <h4>Quick Links</h4>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="destinations.html">Destinations</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+
+    <div class="footer-section">
+      <h4>Follow Us</h4>
+      <div class="social-links">
+        <a href="#">🌐</a>
+        <a href="#">📘</a>
+        <a href="#">🐦</a>
+        <a href="#">📸</a>
+      </div>
+    </div>
+  </div>
+
+  <div class="footer-bottom">
+    <p>&copy; 2025 Travelly. All Rights Reserved.</p>
+  </div>
+</footer>
+
+</body>
+</html>
